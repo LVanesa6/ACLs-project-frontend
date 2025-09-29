@@ -1,0 +1,61 @@
+.reportWrapper {
+  padding: 2rem;
+  background-color: #f0f2f5;
+  font-family: Arial, sans-serif;
+  min-height: 100vh; /* Asegura que la página cubra toda la pantalla */
+}
+
+.report {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  max-width: 900px;
+  margin: auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  /* Asegúrate de no tener altura fija aquí */
+  height: auto;
+  max-height: none;
+  overflow: visible;
+}
+
+.logBox {
+  background-color: #f9f9f9;
+  border: 1px solid #ccc;
+  padding: 1rem;
+  max-height: 300px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  font-family: monospace;
+  font-size: 0.85rem;
+}
+
+.summaryTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.summaryTable th, .summaryTable td {
+  border: 1px solid #ddd;
+  padding: 0.6rem;
+  text-align: center;
+}
+
+.buttonBox {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.downloadButton {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 0.8rem 1.6rem;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.downloadButton:hover {
+  background-color: #145ea8;
+}
